@@ -62,14 +62,35 @@ v2–v5 都在**同一个公开 native 专家、同一批信息**上做改动（
 ```bash
 python ../11/scripts/assets.py all
 mkdir -p ../11/external/open_pool_v15
-kaggle datasets download crtproduction/name-that-llm-open-pool -f ntl_open_pool.parquet -p ../11/external/open_pool_v15 --unzip
-kaggle datasets download crtproduction/name-that-llm-open-pool -f fidelity_by_reasoning.csv -p ../11/external/open_pool_v15 --unzip
+kaggle datasets download crtproduction/name-that-llm-open-pool/17 -f ntl_open_pool.parquet -p ../11/external/open_pool_v15 --unzip
+kaggle datasets download crtproduction/name-that-llm-open-pool/17 -f fidelity_by_reasoning.csv -p ../11/external/open_pool_v15 --unzip
 python scripts/run.py --dry-run
 python scripts/run.py --smoke
 python scripts/run.py --minutes 600
 ```
 
-`data_v6.py` 会校验 v15 文件的 SHA256（`5a3dc822…`）。如果 Kaggle 上的数据集又更新了，SHA 会对不上并停止；这时要指定旧版本下载，或者重新固定新版本。
+作者说的 Open Pool "v15" 对应 Kaggle 数据集版本 **17**（2026-11-13 更新）。上面的命令固定下载这个版本。`data_v6.py` 会校验文件的 SHA256（`5a3dc822…`），对不上就停止。
+
+## 实验记录与诊断（回推 GitHub）
+
+训练协议没有改：`train_v6.py`、`data_v6.py`、门槛和超参数都和之前一样，已有断点可以继续用。新增的部分只负责记录和诊断，不参与任何选择或判定。
+
+| 组件 | 类型 | 产出 |
+|---|---|---|
+| `run.py` | 每一步的完整输出都带 UTC 时间戳写入 `<runs>/logs/<step>.log` | `timeline.jsonl`（每步起止时间和退出码）、`invocations.jsonl`（每次启动的结束状态）、`gpu_samples.csv`（每分钟采样一次 nvidia-smi） |
+| `diag_v6.py --what pretrain` | GPU 推理，pretrain 结束后跑一次 | pretrain 状态在全部 2,699 条官方行上的零样本 BA 和逐类召回。pretrain 只见过 Open Pool，所以这直接衡量外部数据迁移到真实数据的效果 |
+| `diag_v6.py --what seeds` | GPU 推理，每折汤之后跑 | 每个种子和汤在留出行上的首窗 BA、种子之间的一致率，用来看汤是否胜过它自己的种子 |
+| `analyze_v6.py` | CPU，最后自动运行 | `analysis/summary.md`：门槛结果；native 单独时与公开 native 的逐类召回、修好/改坏、易混对、NLL/ECE；ours+公开 native 混合（**仅诊断**）；训练曲线；耗时；显存；数据画像（Pool 与官方数据的长度比、权重、推理设置）。另有 `oof_ours.npz`：原始 OOF 头输出，不含标签和文本 |
+| `records_v6.py --push` | CPU | 把上面这些小文件快照到 `records/<runs 目录名>/`，**只提交这个目录**并推到当前分支 |
+
+诊断步骤失败时只记录，不中断训练；距本窗口截止不到 15 分钟时会推迟到下次续跑。records 不包含权重、断点、token 缓存、比赛或 Pool 文本、账号凭据和主机名；环境变量中的 Kaggle/HF/GitHub token 如果出现在日志里，会被替换掉。**仓库是公开的**，records 下的所有内容任何人都能看到。
+
+```bash
+python scripts/records_v6.py --runs runs_v6_smoke --phase smoke --push   # smoke 之后
+python scripts/records_v6.py --phase progress --push                      # 每次暂停（退出码 75）之后
+python scripts/records_v6.py --phase final --push                         # run.py 输出 DONE 之后
+python scripts/records_v6.py --phase failed --note "原因" --push          # 任何失败之后
+```
 
 ## 构建与提交
 
@@ -89,6 +110,9 @@ python scripts/publish.py --submit
 CUDA_VISIBLE_DEVICES='' python tests/test_data_v6.py
 CUDA_VISIBLE_DEVICES='' python tests/test_train_v6.py
 CUDA_VISIBLE_DEVICES='' python tests/test_decide_v6.py
+CUDA_VISIBLE_DEVICES='' python tests/test_diag_v6.py
+CUDA_VISIBLE_DEVICES='' python tests/test_records_v6.py
+CUDA_VISIBLE_DEVICES='' python tests/test_run_v6.py
 ```
 
 真实 8B 训练还没有运行，这里不代表已经提分。
