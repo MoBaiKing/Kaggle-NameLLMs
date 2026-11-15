@@ -1,0 +1,22 @@
+[2026-11-15T13:56:24+00:00] COMMAND ["/data/lfr/xy/kaggle/Kaggle-NameLLMs/11/11/.venv/bin/python", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=4", "~/ntl-v6/11/12-v6/scripts/diag_v6.py", "--what", "seeds", "--fold", "4", "--seeds", "42,43,44", "--runs", "~/ntl-v6/11/12-v6/runs_v6"]
+[2026-11-15T13:56:29+00:00] `torch_dtype` is deprecated! Use `dtype` instead!
+[2026-11-15T13:56:29+00:00] `torch_dtype` is deprecated! Use `dtype` instead!
+[2026-11-15T13:56:29+00:00] `torch_dtype` is deprecated! Use `dtype` instead!
+[2026-11-15T13:56:29+00:00] `torch_dtype` is deprecated! Use `dtype` instead!
+[2026-11-15T13:56:30+00:00] 
+[2026-11-15T13:56:30+00:00] Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[2026-11-15T13:56:30+00:00] Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[2026-11-15T13:56:30+00:00] Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[2026-11-15T13:56:30+00:00] Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 152.08it/s]
+[2026-11-15T13:56:30+00:00] 
+[2026-11-15T13:56:30+00:00] Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 149.73it/s]
+[2026-11-15T13:56:30+00:00] 
+[2026-11-15T13:56:30+00:00] Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 150.79it/s]
+[2026-11-15T13:56:30+00:00] 
+[2026-11-15T13:56:30+00:00] Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[2026-11-15T13:56:30+00:00] Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 153.26it/s]
+[2026-11-15T13:56:33+00:00] You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[2026-11-15T13:56:33+00:00] You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[2026-11-15T13:56:33+00:00] You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[2026-11-15T13:56:33+00:00] You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[2026-11-15T13:56:49+00:00] {"what": "seeds", "fold": 4, "rows": 540, "metric": "first-window plain head, argmax BA (%)", "split": "official train rows; VALIDATION diagnostics, not the leaderboard", "source_state_sha256": {"seed42": "63bca5e45731413fbb5b1950ab7a0c4a2950e1eaa649a48cc6fe6176b8ec3c15", "seed43": "ef4e7baebf294eefc27b43794b3b220e5e36dfcf57409f14317958cdc9b67fe4", "seed44": "ca0acd1d64974c84d11bfde0fcaee36b73d65d90f5745a76ba5af631093a6208"}, "seed_pairwise_argmax_agreement": {"seed42|seed43": 0.9204, "seed42|seed44": 0.9093, "seed43|seed44": 0.9185}, "prob_mean_of_seeds_ba": 60.74, "soup_ba": 60.56, "soup_minus_best_seed": 0.19, "soup_minus_mean_seed": 0.75, "soup_vs_seed_argmax_agreement": {"seed42": 0.9444, "seed43": 0.9519, "seed44": 0.95}}

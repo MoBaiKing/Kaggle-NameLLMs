@@ -1,0 +1,56 @@
+{
+ "models": {
+  "qwen8": {
+   "plain_scale": 0.9170040432046712,
+   "centered_head_trained": true,
+   "centered_scale": 1.4142135623730947,
+   "centered_calibration_rows": 323,
+   "outer_labels_used": false,
+   "selected_centered_weight": 0.35,
+   "selected_inner_score": 0.6388525780682643,
+   "grid": {
+    "0.0": {
+     "contexts": {
+      "full": 0.6183732752360203,
+      "singletons": 0.6183732752360203,
+      "sparse1_2_s42": 0.6183732752360203,
+      "sparse1_5_s42": 0.6183732752360203,
+      "sparse3_8_s42": 0.6183732752360203
+     },
+     "mean": 0.6183732752360203
+    },
+    "0.15": {
+     "contexts": {
+      "full": 0.636891793754539,
+      "singletons": 0.6183732752360203,
+      "sparse1_2_s42": 0.6245461147421931,
+      "sparse1_5_s42": 0.6276325344952797,
+      "sparse3_8_s42": 0.6338053740014524
+     },
+     "mean": 0.6282498184458969
+    },
+    "0.35": {
+     "contexts": {
+      "full": 0.6617647058823528,
+      "singletons": 0.6183732752360203,
+      "sparse1_2_s42": 0.6339869281045751,
+      "sparse1_5_s42": 0.6339869281045751,
+      "sparse3_8_s42": 0.6461510530137982
+     },
+     "mean": 0.6388525780682643
+    },
+    "0.5": {
+     "contexts": {
+      "full": 0.6525054466230937,
+      "singletons": 0.6183732752360203,
+      "sparse1_2_s42": 0.6274509803921569,
+      "sparse1_5_s42": 0.6249092229484386,
+      "sparse3_8_s42": 0.6394335511982571
+     },
+     "mean": 0.6325344952795933
+    }
+   }
+  }
+ },
+ "source": "11/12 inner calibration rows (held out of both training stages)"
+}

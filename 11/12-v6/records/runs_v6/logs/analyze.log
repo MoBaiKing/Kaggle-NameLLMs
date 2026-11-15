@@ -1,0 +1,2 @@
+[2026-11-15T13:57:26+00:00] COMMAND ["/data/lfr/xy/kaggle/Kaggle-NameLLMs/11/11/.venv/bin/python", "~/ntl-v6/11/12-v6/scripts/analyze_v6.py", "--runs", "~/ntl-v6/11/12-v6/runs_v6"]
+[2026-11-15T13:57:30+00:00] {"decision": "ok", "completions": "ok", "timeline": "ok", "training": "ok", "gpu": "ok", "evaluation": "ok", "native_alone_vs_public": "ok", "pretrain_zero_shot": "ok", "seeds_vs_soup": "ok", "data_profile": "ok"}

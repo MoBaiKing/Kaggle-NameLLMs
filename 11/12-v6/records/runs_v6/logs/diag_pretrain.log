@@ -1,0 +1,22 @@
+[2026-11-15T12:51:51+00:00] COMMAND ["/data/lfr/xy/kaggle/Kaggle-NameLLMs/11/11/.venv/bin/python", "-m", "torch.distributed.run", "--standalone", "--nproc_per_node=4", "~/ntl-v6/11/12-v6/scripts/diag_v6.py", "--what", "pretrain", "--runs", "~/ntl-v6/11/12-v6/runs_v6"]
+[2026-11-15T12:51:56+00:00] `torch_dtype` is deprecated! Use `dtype` instead!
+[2026-11-15T12:51:56+00:00] `torch_dtype` is deprecated! Use `dtype` instead!
+[2026-11-15T12:51:56+00:00] `torch_dtype` is deprecated! Use `dtype` instead!
+[2026-11-15T12:51:56+00:00] `torch_dtype` is deprecated! Use `dtype` instead!
+[2026-11-15T12:51:57+00:00] 
+[2026-11-15T12:51:57+00:00] Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[2026-11-15T12:51:57+00:00] Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[2026-11-15T12:51:57+00:00] Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[2026-11-15T12:51:57+00:00] Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 149.14it/s]
+[2026-11-15T12:51:57+00:00] 
+[2026-11-15T12:51:57+00:00] Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 151.59it/s]
+[2026-11-15T12:51:57+00:00] 
+[2026-11-15T12:51:57+00:00] Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 152.95it/s]
+[2026-11-15T12:51:57+00:00] 
+[2026-11-15T12:51:57+00:00] Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[2026-11-15T12:51:57+00:00] Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 149.09it/s]
+[2026-11-15T12:52:00+00:00] You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[2026-11-15T12:52:00+00:00] You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[2026-11-15T12:52:00+00:00] You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[2026-11-15T12:52:00+00:00] You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[2026-11-15T12:52:23+00:00] {"what": "pretrain", "fold": -1, "rows": 2699, "metric": "first-window plain head, argmax BA (%)", "split": "official train rows; VALIDATION diagnostics, not the leaderboard", "source_state_sha256": {"pretrain": "61dfff78e1571c1af404ad295dc49abafdddea48715f2840c9f9a7c19bfe4e77"}, "per_fold_ba": {"0": 58.52, "1": 59.44, "2": 59.63, "3": 60.84, "4": 58.15}, "note": "pretrain saw pool rows only, so every official row is unseen (zero-shot transfer)"}

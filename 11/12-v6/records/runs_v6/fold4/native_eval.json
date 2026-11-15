@@ -1,0 +1,31 @@
+{
+ "fold": 4,
+ "rows_val": 540,
+ "rows_inner": 324,
+ "single_window_val_rows": 540,
+ "public_runtime_argmax_agreement": 0.9907,
+ "public_runtime_max_abs_logit_diff": 0.1178,
+ "export_argmax_agreement_single_window": 0.9963,
+ "ba_plain_ours_val": 60.74,
+ "ba_plain_public_val": 67.96,
+ "ba_plain_public_author_oof_val": 67.41,
+ "seconds": 28.9,
+ "parity_ok": true,
+ "calibration": {
+  "plain_scale": 0.9438743126816933,
+  "centered_head_trained": true,
+  "centered_scale": 1.4983070768766815,
+  "centered_calibration_rows": 324,
+  "outer_labels_used": false,
+  "selected_centered_weight": 0.35,
+  "selected_inner_score": 0.656172839506173
+ },
+ "artifact_sha256": {
+  "trainables.safetensors": "591355177317b24ecd958999901382a155cf54655ae152ccd66f2a8fe5dab1fa",
+  "native_eval.npz": "b8b813ac31c289ffcd5fe4f78a9cf17310d7413c867e42b1e8c33a8145336a36",
+  "calibration/fold.json": "b4d46e1e466ea2e6e45d61bba170814fe13d9853e72904d8e5016067ec5b839f",
+  "val_rows.npy": "0266f51409b7bcdabc073403c872da45f1cac06cf8ec8de31ad1b7532c4287bb",
+  "inner_rows.npy": "ff51b64bfa4c5696b527d5b6feeec8917f61c460c3737a65d1cc970d436121e6",
+  "done.json": "129f700d0b7558ec36b827c37791796a92ecb99df416cab2ed7039fded771a3e"
+ }
+}

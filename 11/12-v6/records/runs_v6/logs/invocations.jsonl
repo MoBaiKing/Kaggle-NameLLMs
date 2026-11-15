@@ -1,0 +1,2 @@
+{"event": "start", "utc": "2026-11-15T06:08:02.070412+00:00", "argv": ["--minutes", "600"], "deadline": "2026-11-15T16:08:02.070412+00:00", "gpus": ["0, NVIDIA RTX 5000 Ada Generation, 2, 32760, 0, 47, 17.22", "1, NVIDIA RTX 5000 Ada Generation, 2, 32760, 0, 46, 16.26", "2, NVIDIA RTX 5000 Ada Generation, 2, 32760, 0, 49, 21.48", "3, NVIDIA RTX 5000 Ada Generation, 10, 32760, 0, 46, 22.41"]}
+{"event": "end", "utc": "2026-11-15T13:57:30.291953+00:00", "status": "DONE", "seconds": 28168.2}

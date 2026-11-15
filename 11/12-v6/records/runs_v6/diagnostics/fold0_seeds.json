@@ -1,0 +1,129 @@
+{
+ "what": "seeds",
+ "fold": 0,
+ "rows": 540,
+ "metric": "first-window plain head, argmax BA (%)",
+ "split": "official train rows; VALIDATION diagnostics, not the leaderboard",
+ "classes": [
+  "claude-fable-5",
+  "claude-opus-4-6",
+  "claude-opus-4-8",
+  "claude-opus-5",
+  "claude-sonnet-5",
+  "gemini-3.1-pro-preview",
+  "gemini-3.6-flash",
+  "gemini-3.7-flash",
+  "gemini-3.8-flash",
+  "glm-5.3",
+  "glm-5.3-flash",
+  "gpt-5.5",
+  "gpt-5.6-luna",
+  "gpt-5.6-sol",
+  "gpt-5.6-terra",
+  "gpt-6-astra",
+  "kimi-k3",
+  "qwen3.8-max"
+ ],
+ "source_state_sha256": {
+  "seed42": "4de8cb641b9352e6c2bfd757fa02f700aa6d8cbad06a722c31a6b764770e4699",
+  "seed43": "1691efc55493b5cf5e2ca465c5d3d8379cc844233cec7452760a828961ece8ab",
+  "seed44": "d9c731223a2e23d09396f38a29aa468b2089066aec0cef617c264ff050e56d5f"
+ },
+ "outputs_sha256": {
+  "fold0_seeds_seed42.npy": "e05ad9745b63bb7e02f68d94d0e820734cc42cb1ae2cd0ad104bf16a3285993e",
+  "fold0_seeds_seed43.npy": "8a2060c0e8b6ca4617a00ccb1ec16ee5cc894e98c462b7309121a6a92f2bcf51",
+  "fold0_seeds_seed44.npy": "42b2a4bbcca0e5afd0c015c2a72cf0690c6d9172dae079478c2707bce1f82bfb",
+  "fold0_seeds_rows.npy": "120afccee4800188d100c17484edb6f08372d51fcb47827633ee76017bb6196e"
+ },
+ "report": {
+  "seed42": {
+   "ba": 62.04,
+   "recall": {
+    "claude-fable-5": 53.33,
+    "claude-opus-4-6": 83.33,
+    "claude-opus-4-8": 63.33,
+    "claude-opus-5": 73.33,
+    "claude-sonnet-5": 83.33,
+    "gemini-3.1-pro-preview": 76.67,
+    "gemini-3.6-flash": 76.67,
+    "gemini-3.7-flash": 43.33,
+    "gemini-3.8-flash": 53.33,
+    "glm-5.3": 33.33,
+    "glm-5.3-flash": 66.67,
+    "gpt-5.5": 70.0,
+    "gpt-5.6-luna": 60.0,
+    "gpt-5.6-sol": 43.33,
+    "gpt-5.6-terra": 33.33,
+    "gpt-6-astra": 73.33,
+    "kimi-k3": 63.33,
+    "qwen3.8-max": 66.67
+   },
+   "nll": 1.0392,
+   "mean_max_prob": 0.6762
+  },
+  "seed43": {
+   "ba": 60.37,
+   "recall": {
+    "claude-fable-5": 50.0,
+    "claude-opus-4-6": 80.0,
+    "claude-opus-4-8": 70.0,
+    "claude-opus-5": 66.67,
+    "claude-sonnet-5": 76.67,
+    "gemini-3.1-pro-preview": 76.67,
+    "gemini-3.6-flash": 76.67,
+    "gemini-3.7-flash": 43.33,
+    "gemini-3.8-flash": 43.33,
+    "glm-5.3": 36.67,
+    "glm-5.3-flash": 50.0,
+    "gpt-5.5": 66.67,
+    "gpt-5.6-luna": 60.0,
+    "gpt-5.6-sol": 46.67,
+    "gpt-5.6-terra": 26.67,
+    "gpt-6-astra": 76.67,
+    "kimi-k3": 63.33,
+    "qwen3.8-max": 76.67
+   },
+   "nll": 1.0418,
+   "mean_max_prob": 0.6712
+  },
+  "seed44": {
+   "ba": 60.74,
+   "recall": {
+    "claude-fable-5": 50.0,
+    "claude-opus-4-6": 80.0,
+    "claude-opus-4-8": 60.0,
+    "claude-opus-5": 66.67,
+    "claude-sonnet-5": 80.0,
+    "gemini-3.1-pro-preview": 83.33,
+    "gemini-3.6-flash": 73.33,
+    "gemini-3.7-flash": 33.33,
+    "gemini-3.8-flash": 56.67,
+    "glm-5.3": 36.67,
+    "glm-5.3-flash": 63.33,
+    "gpt-5.5": 60.0,
+    "gpt-5.6-luna": 60.0,
+    "gpt-5.6-sol": 50.0,
+    "gpt-5.6-terra": 26.67,
+    "gpt-6-astra": 70.0,
+    "kimi-k3": 70.0,
+    "qwen3.8-max": 73.33
+   },
+   "nll": 1.0399,
+   "mean_max_prob": 0.6768
+  }
+ },
+ "seed_pairwise_argmax_agreement": {
+  "seed42|seed43": 0.9148,
+  "seed42|seed44": 0.9259,
+  "seed43|seed44": 0.9093
+ },
+ "prob_mean_of_seeds_ba": 61.3,
+ "soup_ba": 60.93,
+ "soup_minus_best_seed": -1.11,
+ "soup_minus_mean_seed": -0.12,
+ "soup_vs_seed_argmax_agreement": {
+  "seed42": 0.9556,
+  "seed43": 0.9333,
+  "seed44": 0.9593
+ }
+}

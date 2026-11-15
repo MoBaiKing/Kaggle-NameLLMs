@@ -1,0 +1,76 @@
+{
+ "status": "TRAINED",
+ "method": "v6_native_data_soup",
+ "name": "11/12-v6 data + soup",
+ "args": {
+  "fold": 4,
+  "seeds": [
+   42,
+   43,
+   44
+  ]
+ },
+ "seed_states": {
+  "42": "63bca5e45731413fbb5b1950ab7a0c4a2950e1eaa649a48cc6fe6176b8ec3c15",
+  "43": "ef4e7baebf294eefc27b43794b3b220e5e36dfcf57409f14317958cdc9b67fe4",
+  "44": "ca0acd1d64974c84d11bfde0fcaee36b73d65d90f5745a76ba5af631093a6208"
+ },
+ "protocol": {
+  "method": "v6_native_data_soup",
+  "args": {
+   "stage": "soup",
+   "fold": 4,
+   "seed": 42,
+   "seeds": "42,43,44",
+   "presentations": 400000,
+   "batch": 64,
+   "groups_per_cell": 4,
+   "official_epochs": 2,
+   "inner_prompts": 18,
+   "lr_adapter": 5e-05,
+   "lr_head": 0.0005,
+   "smoothing": 0.05,
+   "cent_coef": 0.5,
+   "lora_drop": 0.05,
+   "feat_drop": 0.1,
+   "weight_decay": 0.01,
+   "warmup": 0.1,
+   "max_steps": 0
+  },
+  "code": {
+   "train_v6.py": "327748c69029e5ea350d894ee55d9f1b3bdf3b07edafd133e4c5cd961f154da3",
+   "data_v6.py": "a58c9ec216e40aa7e9234a1c04784ddcd17569d3cc6c81078e72607c3305a3bd",
+   "train.py": "f108b814867da02eecd072decf636f651da1e21ff2c8c65bdee05aa066f93c7b",
+   "distributed.py": "4d5f5a156139fa1c5934abc9587b9863b2398eef4e98d913315c6ee5a92d109d",
+   "windows.py": "03fb9d7310c4913381273fe9d6f154a7a9ab48e6c9cc962739be2546a0f59c1d",
+   "helpers.py": "a0502fac53ba60270d602b37579c013f01c25ef3540d47002ad28070fe9763f1"
+  },
+  "inputs": {
+   "format": 1,
+   "instruction": "Instruct: Identify the language model that generated the text based on its writing style.\nQuery: ",
+   "limit": 512,
+   "stream": "ce7f0e08fa714bdb9e5aba6a6d087e10d3254465e8acd7e98e7a210c6f7d24bf",
+   "terminal": 151643,
+   "tokenizer": {
+    "config.json": "dcccf7c7890c8debc4af8dace8d6acd8dd50bd56d50d4d8b60529381ba3de3d7",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "tokenizer.json": "83cdf8c3a34f68862319cb1810ee7b1e2c0a44e0864ae930194ddb76bb7feb8d",
+    "tokenizer_config.json": "2f58f4bbd7bbce15d683f525954ef3a92cd82f5e06415a9c513859bf8ab72436",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+   },
+   "tokenizers": "0.22.2",
+   "train": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+   "transformers": "4.57.1"
+  },
+  "stream": "ce7f0e08fa714bdb9e5aba6a6d087e10d3254465e8acd7e98e7a210c6f7d24bf",
+  "folds": "d6921261b37b0f8af03d0683aec7b4b37ba74b139fc8cbc183771f511879220a",
+  "seeds": {
+   "42": "63bca5e45731413fbb5b1950ab7a0c4a2950e1eaa649a48cc6fe6176b8ec3c15",
+   "43": "ef4e7baebf294eefc27b43794b3b220e5e36dfcf57409f14317958cdc9b67fe4",
+   "44": "ca0acd1d64974c84d11bfde0fcaee36b73d65d90f5745a76ba5af631093a6208"
+  }
+ },
+ "protocol_sha256": "996532162b0d69ed07bc79277f08da75c4462f09b1e1bd735030426b79b338d9",
+ "export_sha256": "591355177317b24ecd958999901382a155cf54655ae152ccd66f2a8fe5dab1fa",
+ "val_ba_first_window": 0.6055555555555556
+}

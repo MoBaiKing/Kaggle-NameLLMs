@@ -1,0 +1,56 @@
+{
+ "pool_rows": 226191,
+ "dropped_prompt_near": 6560,
+ "kept": 219631,
+ "effective_rows_per_label": {
+  "claude-fable-5": 8302,
+  "claude-opus-4-6": 5973,
+  "claude-opus-4-8": 7502,
+  "claude-opus-5": 5795,
+  "claude-sonnet-5": 7667,
+  "gemini-3.1-pro-preview": 3307,
+  "gemini-3.6-flash": 8252,
+  "gemini-3.7-flash": 1461,
+  "gemini-3.8-flash": 11148,
+  "glm-5.3": 8143,
+  "glm-5.3-flash": 6946,
+  "gpt-5.5": 7122,
+  "gpt-5.6-luna": 11354,
+  "gpt-5.6-sol": 9254,
+  "gpt-5.6-terra": 10246,
+  "gpt-6-astra": 6099,
+  "kimi-k3": 4268,
+  "qwen3.8-max": 2811
+ },
+ "fidelity_factors": {
+  "glm-5.3|default": 1.0,
+  "glm-5.3|low": 0.7,
+  "glm-5.3|unknown": 0.825,
+  "kimi-k3|default": 0.544,
+  "kimi-k3|high": 1.0,
+  "kimi-k3|low": 0.3,
+  "kimi-k3|off": 0.382,
+  "kimi-k3|other": 0.344,
+  "kimi-k3|unknown": 0.843,
+  "qwen3.8-max|default": 0.749,
+  "qwen3.8-max|low": 0.3,
+  "qwen3.8-max|other": 0.953,
+  "qwen3.8-max|unknown": 1.0
+ },
+ "pool_sha256": "5a3dc82288328abedf49b7dd5e866e5c69eb922f9d6008e6fd78cf5153c12332",
+ "fidelity_sha256": "f8966d63dc586f922ca549834bd4a248b8d80e1d4c813f35c2e4c2442cd9d8de",
+ "official_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+ "payload_sha256": "ce7f0e08fa714bdb9e5aba6a6d087e10d3254465e8acd7e98e7a210c6f7d24bf",
+ "rules": {
+  "w_min": 0.05,
+  "w_max": 10.0,
+  "fid_floor": 0.3,
+  "fid_labels": [
+   "kimi-k3",
+   "glm-5.3",
+   "qwen3.8-max"
+  ],
+  "sim_max": 0.25
+ },
+ "code_sha256": "a58c9ec216e40aa7e9234a1c04784ddcd17569d3cc6c81078e72607c3305a3bd"
+}
