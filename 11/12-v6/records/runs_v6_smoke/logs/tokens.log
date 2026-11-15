@@ -1,0 +1,2 @@
+[2026-11-15T06:03:45+00:00] COMMAND ["/data/lfr/xy/kaggle/Kaggle-NameLLMs/11/11/.venv/bin/python", "~/ntl-v6/11/12/scripts/windows.py", "--data", "~/ntl-v6/11/11/data/original", "--stream", "~/ntl-v6/11/12-v6/cache/stream_v6.parquet", "--model", "~/ntl-v6/11/11/base_staged", "--out", "~/ntl-v6/11/12-v6/cache/tokens_v6"]
+[2026-11-15T06:04:03+00:00] {"rows": 222330, "tokens": 36531309, "ready": true}

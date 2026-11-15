@@ -1,0 +1,149 @@
+{
+ "phase": "smoke",
+ "note": "",
+ "utc": "2026-11-15T06:07:13.674863+00:00",
+ "runs": "runs_v6_smoke",
+ "stages": {
+  "pretrain": "TRAINED",
+  "finetune/fold0/seed42": "TRAINED",
+  "finetune/fold0/seed43": "TRAINED",
+  "fold0": "TRAINED"
+ },
+ "last_launcher_status": "SMOKE_DONE",
+ "last_launcher_error": null,
+ "launcher_calls": 1,
+ "decision": null,
+ "analysis_exit_code": 0,
+ "scope": "VALIDATION diagnostics on official train rows, not the leaderboard",
+ "files": {
+  "analysis/per_class.csv": {
+   "bytes": 730,
+   "sha256": "0600984841c66f0b4a0e9dcb84dcac21a3953a1aadb3dd780a8cd9d5b4ee6999"
+  },
+  "analysis/summary.json": {
+   "bytes": 20313,
+   "sha256": "623ed3a21f216dfd138a2ab14d38fd97b80901f4425e8f23a39bd2bd93764f35"
+  },
+  "analysis/summary.md": {
+   "bytes": 1305,
+   "sha256": "8e1633a7531e2191d4f3aed7b377f5c7b7264fbaf57960d81dc32260afe1ffb7"
+  },
+  "analysis/training_curves.csv": {
+   "bytes": 265,
+   "sha256": "ccd4af98a18b492fcd58dadc96a4fd620a0655aab124220399820b58a1479674"
+  },
+  "diagnostics/fold0_seeds.json": {
+   "bytes": 2288,
+   "sha256": "eaa40ec7e4c277b332710be076b6d20485995dc5bc5ec42e3d5b9cef947f0350"
+  },
+  "diagnostics/fold0_seeds_rows.npy": {
+   "bytes": 640,
+   "sha256": "73398db95ea143898b07c3497d14e6531aa7caf3432a35f27c7a002a84698362"
+  },
+  "diagnostics/fold0_seeds_seed42.npy": {
+   "bytes": 4736,
+   "sha256": "b013d72542ac2ee28502f699b31c1315bc599f8158ae8c4d494dd41f57994272"
+  },
+  "diagnostics/fold0_seeds_seed43.npy": {
+   "bytes": 4736,
+   "sha256": "e14f7ab972fb0efd4cdbbbfa161da789525e1fc055febe4922a52b9c070a8db3"
+  },
+  "diagnostics/pretrain_official.json": {
+   "bytes": 1537,
+   "sha256": "98e7c9c3c98074d6c96247d010b42953daa342c747f83575c758982ce43ea2a7"
+  },
+  "diagnostics/pretrain_official_pretrain.npy": {
+   "bytes": 4736,
+   "sha256": "d6a69d136cff415a55e79e392a51812edcbf5f356f2758b95db282e555ed04eb"
+  },
+  "diagnostics/pretrain_official_rows.npy": {
+   "bytes": 640,
+   "sha256": "e59dc1dc4abcdbb6428e92a71180ae5aeb2747a990654bf1608a8a94ee96b5bd"
+  },
+  "env.json": {
+   "bytes": 2907,
+   "sha256": "5e52613f4a7f6c2e0436c4308ee2d8c862559e491a2817599e6dba8d943a4d38"
+  },
+  "finetune/fold0/seed42/done.json": {
+   "bytes": 2442,
+   "sha256": "534d623635b0c8809da9daef668f1d09c7216faa2c7cb998dc03bdd4bbcf3716"
+  },
+  "finetune/fold0/seed43/done.json": {
+   "bytes": 2442,
+   "sha256": "3c4996cbf69c5839cdfc1332a43a08aa5e3f293bce5a814cec6e88b7dc40e955"
+  },
+  "fold0/done.json": {
+   "bytes": 2732,
+   "sha256": "7668b082e6b2cb349495f4a7bc6633aad27c549140ae0ddc7971db9f993b2f71"
+  },
+  "fold0/smoke_ok.json": {
+   "bytes": 379,
+   "sha256": "39af5fb64e300f1254ccdce002433cb2c3592518c45cb0eecd41f7c8a72b7c2b"
+  },
+  "inputs/experiment_plan.json": {
+   "bytes": 1933,
+   "sha256": "8466a56fbda4784d7955718f8d2cebdb369c8dec1b53e35a3c4bf1f57e08f390"
+  },
+  "inputs/stream_v6.json": {
+   "bytes": 1517,
+   "sha256": "858292e4d40759e3db3baef4fb09b724214b6f292b8e3fecdf3fd86c5f5c4d0e"
+  },
+  "inputs/tokens_v6_manifest.json": {
+   "bytes": 1153,
+   "sha256": "05bcf64666f110e0f7953b9f24d58e5fb3d61fffdf4f0e3574713b65eb5cc700"
+  },
+  "logs/analyze.log": {
+   "bytes": 456,
+   "sha256": "f92ce2f1bc1b43c63765da3909f2afd1647dcc98e03e33b6dd1db411c79d867d"
+  },
+  "logs/diag_pretrain.log": {
+   "bytes": 2976,
+   "sha256": "365c4298396bfcebd063d2f10bee3c5a5ce446859e72394671d1bea2f0d0b22f"
+  },
+  "logs/diag_seeds_f0.log": {
+   "bytes": 3103,
+   "sha256": "c0b0f5fea60629c9f297c02e2859804b16b0d9de30ea18629ef62d19e6801241"
+  },
+  "logs/evaluate_f0.log": {
+   "bytes": 620,
+   "sha256": "c9f63030246226784fe3fa8ee1ac45dc9b1c8ea0dc2b89c2a8fe51cc50a83797"
+  },
+  "logs/finetune_f0_s42.log": {
+   "bytes": 2869,
+   "sha256": "780c8885bee81737990218ea5451e2edf2054925e1b3d5601579ec6e111ee122"
+  },
+  "logs/finetune_f0_s43.log": {
+   "bytes": 2869,
+   "sha256": "be94bafb03bb64df72fa8ddb827a2f5edf036830d11f410d54f8492533e2d091"
+  },
+  "logs/gpu_samples.csv": {
+   "bytes": 1152,
+   "sha256": "1aec21c6fdbeb4d6c3f9ae7df356720ff29c34e51037c6e7560f484ac78b2020"
+  },
+  "logs/invocations.jsonl": {
+   "bytes": 488,
+   "sha256": "8e1850e097ad62450d820d4ef56ae007e3dd4ea2a320d4d2249311a8e0a3e2e4"
+  },
+  "logs/pretrain.log": {
+   "bytes": 2866,
+   "sha256": "e1215b84a66cc048e6d48ac664b620108bee19849aac07fa505f09a9b8a2d3a0"
+  },
+  "logs/soup_f0.log": {
+   "bytes": 2791,
+   "sha256": "6fc38c2b604f1818240b61f22da952a3b3e8a30362325c0122eb388ed4aa2a3f"
+  },
+  "logs/timeline.jsonl": {
+   "bytes": 3483,
+   "sha256": "57af3946faf379c2fa72c3ae6b4d766996ac84f97a12c3709faa312b8d4f539d"
+  },
+  "logs/tokens.log": {
+   "bytes": 402,
+   "sha256": "a72e0294990d6e3e44aa9964bd745d77017eb234881e4d9cff6842f461ec00cb"
+  },
+  "pretrain/done.json": {
+   "bytes": 2347,
+   "sha256": "2798b7947c9527e34d59d211abcfc8054362c2ed74636d57c0426d69e7c245c9"
+  }
+ },
+ "skipped": []
+}

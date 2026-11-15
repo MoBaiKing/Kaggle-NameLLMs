@@ -1,0 +1,2 @@
+{"event": "start", "utc": "2026-11-15T06:03:45.014509+00:00", "argv": ["--smoke"], "deadline": "2026-11-15T16:03:45.014509+00:00", "gpus": ["0, NVIDIA RTX 5000 Ada Generation, 2, 32760, 0, 38, 16.53", "1, NVIDIA RTX 5000 Ada Generation, 2, 32760, 0, 37, 13.60", "2, NVIDIA RTX 5000 Ada Generation, 2, 32760, 0, 39, 18.00", "3, NVIDIA RTX 5000 Ada Generation, 10, 32760, 0, 37, 19.80"]}
+{"event": "end", "utc": "2026-11-15T06:06:40.164762+00:00", "status": "SMOKE_DONE", "seconds": 175.2}
