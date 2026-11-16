@@ -1,0 +1,210 @@
+{
+  "competition": "name-that-llm",
+  "researched_at": "2026-11-16",
+  "timezone": "Asia/Shanghai",
+  "github_destination": "MoBaiKing/Kaggle-NameLLMs",
+  "score_policy": "Reported scores are author-reported or Kaggle search metadata, not measured in this task; no final ranking verified.",
+  "sources": [
+    {
+      "id": "D1-readme",
+      "method_id": "D1",
+      "repository": "satriadaffa/name-that-llm",
+      "path": "README.md",
+      "url": "https://github.com/satriadaffa/name-that-llm/blob/main/README.md",
+      "blob_sha": "ad67a1acd39139e5c1e2cf4fc72687737009af31",
+      "blob_api_url": "https://api.github.com/repos/satriadaffa/name-that-llm/git/blobs/ad67a1acd39139e5c1e2cf4fc72687737009af31",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D1-src-cv_multiview.py",
+      "method_id": "D1",
+      "repository": "satriadaffa/name-that-llm",
+      "path": "src/cv_multiview.py",
+      "url": "https://github.com/satriadaffa/name-that-llm/blob/main/src/cv_multiview.py",
+      "blob_sha": "e0818cf86ba2b177484d6cb50864ce1963e5aae7",
+      "blob_api_url": "https://api.github.com/repos/satriadaffa/name-that-llm/git/blobs/e0818cf86ba2b177484d6cb50864ce1963e5aae7",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D2-readme",
+      "method_id": "D2",
+      "repository": "dcw06/NameThatLLM",
+      "path": "README.md",
+      "url": "https://github.com/dcw06/NameThatLLM/blob/main/README.md",
+      "blob_sha": "e7d8e351dbfc5ba1d37f480deb6ff6f7423e9c86",
+      "blob_api_url": "https://api.github.com/repos/dcw06/NameThatLLM/git/blobs/e7d8e351dbfc5ba1d37f480deb6ff6f7423e9c86",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D2-docs-qwen-blend.md",
+      "method_id": "D2",
+      "repository": "dcw06/NameThatLLM",
+      "path": "docs/qwen-blend.md",
+      "url": "https://github.com/dcw06/NameThatLLM/blob/main/docs/qwen-blend.md",
+      "blob_sha": "e4291bb3fb155e22f4615f35ae12bf1d311a072b",
+      "blob_api_url": "https://api.github.com/repos/dcw06/NameThatLLM/git/blobs/e4291bb3fb155e22f4615f35ae12bf1d311a072b",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D3-readme",
+      "method_id": "D3",
+      "repository": "YeshwanthUdayshankar/name-that-llm",
+      "path": "README.md",
+      "url": "https://github.com/YeshwanthUdayshankar/name-that-llm/blob/main/README.md",
+      "blob_sha": "ee78416fbfc9a0fd44055fb9e70cb6e9fd07a81d",
+      "blob_api_url": "https://api.github.com/repos/YeshwanthUdayshankar/name-that-llm/git/blobs/ee78416fbfc9a0fd44055fb9e70cb6e9fd07a81d",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D3-src-embed.py",
+      "method_id": "D3",
+      "repository": "YeshwanthUdayshankar/name-that-llm",
+      "path": "src/embed.py",
+      "url": "https://github.com/YeshwanthUdayshankar/name-that-llm/blob/main/src/embed.py",
+      "blob_sha": "7088515cdaebf063afae9f3629cbd3cdbdbd953b",
+      "blob_api_url": "https://api.github.com/repos/YeshwanthUdayshankar/name-that-llm/git/blobs/7088515cdaebf063afae9f3629cbd3cdbdbd953b",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D4-readme",
+      "method_id": "D4",
+      "repository": "zayd8890/Name_That_LLM",
+      "path": "README.md",
+      "url": "https://github.com/zayd8890/Name_That_LLM/blob/Name_That_LLM/README.md",
+      "blob_sha": "7a2991061508961c7970c503cb7bd767b130c939",
+      "blob_api_url": "https://api.github.com/repos/zayd8890/Name_That_LLM/git/blobs/7a2991061508961c7970c503cb7bd767b130c939",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D4-src-train_qlora.py",
+      "method_id": "D4",
+      "repository": "zayd8890/Name_That_LLM",
+      "path": "src/train_qlora.py",
+      "url": "https://github.com/zayd8890/Name_That_LLM/blob/Name_That_LLM/src/train_qlora.py",
+      "blob_sha": "66f77f77c9f316bd1f45c06f65cc338b932ca663",
+      "blob_api_url": "https://api.github.com/repos/zayd8890/Name_That_LLM/git/blobs/66f77f77c9f316bd1f45c06f65cc338b932ca663",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D4-SUBMISSIONS.md",
+      "method_id": "D4",
+      "repository": "zayd8890/Name_That_LLM",
+      "path": "SUBMISSIONS.md",
+      "url": "https://github.com/zayd8890/Name_That_LLM/blob/Name_That_LLM/SUBMISSIONS.md",
+      "blob_sha": "61535a294f759f5468380de497e3a473f56571a4",
+      "blob_api_url": "https://api.github.com/repos/zayd8890/Name_That_LLM/git/blobs/61535a294f759f5468380de497e3a473f56571a4",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D5-readme",
+      "method_id": "D5",
+      "repository": "tannxin/name-that-llm-open",
+      "path": "README.md",
+      "url": "https://github.com/tannxin/name-that-llm-open/blob/main/README.md",
+      "blob_sha": "c2a5f9eaf72177bd5b869e90b37650e772112932",
+      "blob_api_url": "https://api.github.com/repos/tannxin/name-that-llm-open/git/blobs/c2a5f9eaf72177bd5b869e90b37650e772112932",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D5-docs-results.md",
+      "method_id": "D5",
+      "repository": "tannxin/name-that-llm-open",
+      "path": "docs/results.md",
+      "url": "https://github.com/tannxin/name-that-llm-open/blob/main/docs/results.md",
+      "blob_sha": "a49328621679aaba20e1dc16a7ab50462254f148",
+      "blob_api_url": "https://api.github.com/repos/tannxin/name-that-llm-open/git/blobs/a49328621679aaba20e1dc16a7ab50462254f148",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D6-readme",
+      "method_id": "D6",
+      "repository": "stewari1210/name-that-llm",
+      "path": "README.md",
+      "url": "https://github.com/stewari1210/name-that-llm/blob/main/README.md",
+      "blob_sha": "e046ed213a774f6ac41a5d92fbc5f803d5ba63d1",
+      "blob_api_url": "https://api.github.com/repos/stewari1210/name-that-llm/git/blobs/e046ed213a774f6ac41a5d92fbc5f803d5ba63d1",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "A1-readme",
+      "method_id": "A1",
+      "repository": "rbiswasfc/llm-detect-ai",
+      "path": "README.md",
+      "url": "https://github.com/rbiswasfc/llm-detect-ai/blob/main/README.md",
+      "blob_sha": "bc279cbf7b3e7fe6c68b9cbff4539a7b3c7a46fe",
+      "blob_api_url": "https://api.github.com/repos/rbiswasfc/llm-detect-ai/git/blobs/bc279cbf7b3e7fe6c68b9cbff4539a7b3c7a46fe",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "A2-fewshot_iclr2024-README.md",
+      "method_id": "A2",
+      "repository": "llnl/LUAR",
+      "path": "fewshot_iclr2024/README.md",
+      "url": "https://github.com/llnl/LUAR/blob/main/fewshot_iclr2024/README.md",
+      "blob_sha": "d5c081b479b3c76810164d179da7cf9a479b67be",
+      "blob_api_url": "https://api.github.com/repos/llnl/LUAR/git/blobs/d5c081b479b3c76810164d179da7cf9a479b67be",
+      "access": "github_file_read",
+      "verification": "Read source/documentation; no training reproduction or independent Kaggle score verification.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "OFFICIAL",
+      "url": "https://www.kaggle.com/competitions/name-that-llm/overview/abstract",
+      "access": "official_search_snapshot",
+      "verification": "Official task, balanced accuracy, timeline, submission and runtime requirements; direct overview/data fetches had cache misses.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D7",
+      "url": "https://www.kaggle.com/code/wadigongren/name-that-llm-0684-clean-baseline",
+      "metadata_url": "https://www.kaggle.com/code/wadigongren/name-that-llm-0684-clean-baseline/comments",
+      "access": "kaggle_metadata_only",
+      "version": "1",
+      "observed_public_score": 0.684,
+      "verification": "Search snapshot metadata only; full code, checkpoint inputs and hidden runtime not verified.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "D8",
+      "url": "https://www.kaggle.com/code/saddamaditya/name-that-llm-two-stage-lora-hungarian",
+      "access": "kaggle_metadata_only",
+      "version": "1",
+      "observed_public_score": 0.604,
+      "verification": "Search snapshot metadata only; method in title not audited against full code.",
+      "accessed_date": "2026-11-16"
+    },
+    {
+      "id": "A1-WRITEUP",
+      "url": "https://www.kaggle.com/competitions/llm-detect-ai-generated-text/writeups/comprehensive-1st-place-write-up",
+      "access": "official_search_snapshot",
+      "verification": "Title confirms 1st-place write-up; technical details sourced from authors' GitHub README.",
+      "accessed_date": "2026-11-16"
+    }
+  ]
+}
